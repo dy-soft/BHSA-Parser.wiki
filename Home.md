@@ -1,32 +1,3 @@
-
-<?xml version='1.0' encoding='utf-8'?>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="de">
-
-<head>
-<title>tf_paeser</title>
-<script src="tf_parser.js" type="text/javascript"></script>
-<style>
-h1 {
-  font-size: 200%;
-  text-align: center;
-  margin: 20px;
-}
-h2 {
-  text-align: center;
-}
-tr {
-  margin: 0;
-  padding: 0;
-}
-td {
-  margin: 0px;
-  padding: 5px;
-  border: 1px solid black;
-}
-</style>
-</head>
-
-<body>
 <h1>Parse the BHSA-Text-Fabric-Dump into MySQL</h1>
 <h2>For a fully structured and fully featured Database of the Biblica Hebraeica Stuttgartensia Amstelodamensis</h2>
 <table>
@@ -139,5 +110,3 @@ td {
           <br/>…even if I maybe have the might to tramle on them…
           <br/>…laugh me out, if you want to…</li>
     </ul>
-</body>
-</html>
