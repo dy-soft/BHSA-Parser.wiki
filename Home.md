@@ -105,8 +105,11 @@
           My carbon-hydrogen and bi-hydrogen-oxyde based VPPC (very personal proteine computer) is aging, free storage-space and MIPS are getting rarer.
           Therefore I'm not willing or able to learn some next languages, only for a single purpose.
           I want a good part of the capacity and perforance being left for the Bible itself, the one and only motivation for everything mentioned here.<br/>
-          (local images are not possible here)
+          
           Last but not least, I'm not necessarily the best friend of poisonous serpents…
           <br/>…even if I maybe have the might to tramle on them…
           <br/>…laugh me out, if you want to…</li>
     </ul>
+    <p>I'm not arguing about, if herewith there is new or old whine filled in new or old skins.
+       A new spiritual baby should be born, and one will see how it develops over time.
+    </p>
