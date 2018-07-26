@@ -7,7 +7,7 @@
       <td style="width: 10em; font-weight: bold">Source Text</td>
       <td style="width: 10em">
         <a href="https://www.bibelwissenschaft.de/online-bibeln/biblia-hebraica-stuttgartensia-bhs/lesen-im-bibeltext/">
-          <img src="images/marke_bibelwissenschaft_de.png">
+          (local images are not possible here)
         </a>
         </td>
         <td style="width: 15em">Das Wissenschaftliche Portal der Deutschen Bibelgesellschaft Stuttgart</td>
@@ -17,7 +17,7 @@
         <td style="width: 7em; font-weight: bold">Additional Sience</td>
         <td style="background-color: #0089CF">
           <a href="https://research.vu.nl/en/publications/comprises-the-complete-text-of-the-biblia-hebraica-stuttgartensia">
-            <img src="images/headerImage.png">
+            (local images are not possible here)
           </a>
         </td>
         <td style="width: 15em">Vrije Universiteit Amsetrdam: Faculty of Religion and Theology</td>
@@ -27,7 +27,7 @@
         <td style="font-weight: bold">Publisher</td>
         <td>
           <a href="http://etcbc.nl">
-            <img src="images/ETCBC-logo.png">
+            (local images are not possible here)
           </a>
         </td>
         <td>EEP TALSTRA CENTRE FOR BIBLE AND COMPUTER</td>
@@ -37,7 +37,7 @@
         <td style="font-weight: bold">Documentation</td>
         <td>
           <a href="https://etcbc.github.io/bhsa/features/hebrew/2017/0_home.html">
-            <img src="images/ETCBC-logo.png">
+            (local images are not possible here)
           </a>
         </td>
         <td>BHSA 2017 Features</td>
@@ -48,7 +48,7 @@
         <td style="font-weight: bold">Online Version</td>
         <td style="text-align: center">
           <a href="https://shebanq.ancient-data.org">
-            <img src="images/shebanq_logo_small.png" style="width: 3em">
+            (local images are not possible here)
           </a>
         </td>
         <td>SHEBANQ Ancient Data</td>
@@ -61,7 +61,7 @@
         <td style="font-weight: bold">Local Version</td>
         <td style="text-align: center">
           <a href="https://github.com/Dans-labs/text-fabric">
-            <img src="images/tficon-small.png" style="width: 3em">
+            (local images are not possible here)
           </a>
         </td>
         <td>Text-Fabric</td>
@@ -105,7 +105,7 @@
           My carbon-hydrogen and bi-hydrogen-oxyde based VPPC (very personal proteine computer) is aging, free storage-space and MIPS are getting rarer.
           Therefore I'm not willing or able to learn some next languages, only for a single purpose.
           I want a good part of the capacity and perforance being left for the Bible itself, the one and only motivation for everything mentioned here.<br/>
-          <img src="images/Python.png" style="width: 4em; padding-right: 0.5em; float: left">
+          (local images are not possible here)
           Last but not least, I'm not necessarily the best friend of poisonous serpents…
           <br/>…even if I maybe have the might to tramle on them…
           <br/>…laugh me out, if you want to…</li>
