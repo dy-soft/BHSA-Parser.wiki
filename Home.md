@@ -110,6 +110,5 @@
           <br/>…even if I maybe have the might to tramle on them…
           <br/>…laugh me out, if you want to…</li>
     </ul>
-    <p>I'm not arguing about, if herewith there is new or old whine filled in new or old skins.
-       A new spiritual baby should be born, and one will see how it develops over time.
-    </p>
+I'm not arguing about, if herewith there is new or old whine filled in new or old skins.
+A new spiritual baby should be born, and one will see how it develops over time.
